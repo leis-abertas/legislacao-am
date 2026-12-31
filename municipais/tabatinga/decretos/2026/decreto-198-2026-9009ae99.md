@@ -9,7 +9,7 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "d882ada1894a8837e343d5c80285b67c82ea5d22f7d74d6c02d9a19dd9d80175"
+sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
 sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
 sha256_pdf: "9f6079de7536489aff09779be03e078910038d16cba16d82f502be97f2aa02c1"
 sha256_texto_pdf: "956259ec18cfec6094c79c983f1ee617e7d9334c1233c8cfdbc275b0a4b4663a"
