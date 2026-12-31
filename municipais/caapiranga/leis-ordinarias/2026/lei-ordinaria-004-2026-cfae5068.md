@@ -4,20 +4,20 @@ uf: "AM"
 municipio: "CAAPIRANGA"
 tipo: "Lei Ordinária"
 numero: "004"
-data: ""
+data: 2026-05-05
 ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "9f6079de7536489aff09779be03e078910038d16cba16d82f502be97f2aa02c1"
-sha256_texto_pdf: "956259ec18cfec6094c79c983f1ee617e7d9334c1233c8cfdbc275b0a4b4663a"
+sha256_texto_pdf: "4ccc151f2e49bc2f9ae10463fdcfaf276a124603bb1d31360695f9db38522d9f"
 publicacao: "Diário Oficial de 12/05/2026"
 data_publicacao: 2026-05-12
 codigo_identificador: "CFAE5068"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118856_2026-05-11_b0eb3d7494d93fcaba4a2bd1aec757ff.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # LEI MUNICIPAL Nº 004/2026.
 
@@ -36,14 +36,10 @@ que venham a surgir no seu período de implementação.
 Art.  3º  O  Plano  Plurianual  é  estruturado  por programas  dos Poderes  Legislativo  e  Executivo,  harmonizados  com os  objetivos  e  as  orientações
 estratégicas de governo, conforme Anexos I e II.
 Art. 4º As Diretrizes Estratégicas do PPA 2022-2025 são:
-–
-I    Promover o desenvolvimento social, econômico e cultural do Município.
-–
-II    Reduzir as desigualdades econômicas e sociais.
-–
-III    Qualificar o atendimento à população, promovendo saúde, educação, segurança e bem-estar.
-–
-IV    Fortalecer a gestão pública.
+I – Promover o desenvolvimento social, econômico e cultural do Município.
+II – Reduzir as desigualdades econômicas e sociais.
+III – Qualificar o atendimento à população, promovendo saúde, educação, segurança e bem-estar.
+IV – Fortalecer a gestão pública.
 Art. 5º Para cumprimento das legislações que disciplinam o Plano Plurianual e para efeito desta Lei, entende-se por:
 I - programa: conjunto articulado de ações visando à concretização de um objetivo comum, sendo mensurado por indicadores e desdobrando-se em:
 a. Programa Finalístico: resulta em bens e/ou serviços ofertados diretamente à sociedade;
@@ -124,10 +120,8 @@ suporte técnico qual ificado para atender tanto as demandas administrativas qua
 rotinas internas, fortalecer o contro le administrativo, melhorar a gestão de pessoas, otimizar o uso de recursos públicos e ampliar a capacidade de
 resposta dos setores de apoio.
 Justificativa: A justificativa para o programa decorre da necessidade de assegurar que as atividades meio da instituição sejam executadas de forma
-—
-eficiente, organizada e al inhada aos princípios da administração pública, permitindo que as áreas finalísticas       como a atuação legislativa e a
-—
-fiscalização       funcionem com pleno supo rte. A melhoria da gestão administrativa reduz retrabalho, fortalece a governança, otimiza recursos,
+eficiente, organizada e al inhada aos princípios da administração pública, permitindo que as áreas finalísticas — como a atuação legislativa e a
+fiscalização —  funcionem com pleno supo rte. A melhoria da gestão administrativa reduz retrabalho, fortalece a governança, otimiza recursos,
 aumenta a transparência e garante melhores condições de t rabalho aos servidores, impactando diretamente na qualidade dos serviços prestados ao
 cidadão.
 Público Alvo: Os servidores das áreas administrativas, unidades de suporte institucional, gestores, parlamentares que dependem de apoio técnico-

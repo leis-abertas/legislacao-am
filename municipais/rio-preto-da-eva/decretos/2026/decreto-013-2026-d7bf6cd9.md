@@ -9,15 +9,15 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "9f6079de7536489aff09779be03e078910038d16cba16d82f502be97f2aa02c1"
-sha256_texto_pdf: "956259ec18cfec6094c79c983f1ee617e7d9334c1233c8cfdbc275b0a4b4663a"
+sha256_texto_pdf: "4ccc151f2e49bc2f9ae10463fdcfaf276a124603bb1d31360695f9db38522d9f"
 publicacao: "Diário Oficial de 12/05/2026"
 data_publicacao: 2026-05-12
 codigo_identificador: "D7BF6CD9"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118856_2026-05-11_b0eb3d7494d93fcaba4a2bd1aec757ff.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # DECRETO Nº 013, DE 11 DE MAIO DE 2026
 
@@ -109,8 +109,7 @@ difusão ou extração;
 XI - consentimento: manifestação livre, informada e inequívoca pela
 qual o titular concorda com o tratamento de seus dados pessoais para
 uma finalidade determinada;
-–
-II    plano de adequação: conjunto das regras de boas práticas e de
+II – plano de adequação: conjunto das regras de boas práticas e de
 governança  de  dados  pessoais  que  estabeleçam  as  condições  de
 organização,   o   regime   de   funcionamento,   os   procedimentos,   as
 normas de segurança, os padrões técnicos, as obrigações específicas
@@ -193,12 +192,10 @@ SEÇÃO I
 DO ATENDIMENTO AO TITULAR DOS DADOS
 Art. 9º .  As manifestações do titular de dados ou seu representante
 legal serão atendidas:
-–
-I     eletronicamente, observada a garantia da prevenção à fraude e à
+I – eletronicamente, observada a garantia da prevenção à fraude e à
 segurança do titular, nos processos de identificação e autenticação de
 cadastro em sistemas eletrônicos;
-–
-II       presencialmente   perante   a   Ouvidoria-Geral   do   Município,
+II  –   presencialmente   perante   a   Ouvidoria-Geral   do   Município,
 mediante  a  apresentação  de  documentos  oficiais  que  permitam  a
 identificação.
 § 1º No caso de titular incapaz, deverá ser apresentada a certidão de
@@ -281,18 +278,14 @@ Executivo.
 possuam conhecimento dos processos internos e fluxos de dados de
 suas respectivas unidades.
 Art. 17. Compete ao Comitê de Privacidade e Proteção de Dados:
-–
-I    estabelecer normas complementares e procedimentos internos para
+I – estabelecer normas complementares e procedimentos internos para
 a proteção de dados pessoais;
-–
-II     atuar em conjunto com a Ouvidoria-Geral do Município para o
+II – atuar em conjunto com a Ouvidoria-Geral do Município para o
 tratamento  de  demandas  e  incidentes  relevantes  identificados  nos
 canais de atendimento;
-–
-III    promover a integração entre os órgãos municipais para garantir a
+III – promover a integração entre os órgãos municipais para garantir a
 conformidade com a LGPD;
-–
-IV    deliberar sobre padrões técnicos de segurança e boas práticas de
+IV – deliberar sobre padrões técnicos de segurança e boas práticas de
 governança.
 Art.  18.  A  participação  no  CPPD  será  considerada  prestação  de
 serviço público relevante, não sendo remunerada.
@@ -325,53 +318,42 @@ pessoais.
 SEÇÃO I
 DA OUVIDORIA-GERAL NA APLICAÇÃO DA LGPD
 Art. 21. Compete à Ouvidoria-Geral do Município:
-–
-I       orientar  os  encarregados  dos  órgãos  e  entidades  quanto  à
+I  –   orientar  os  encarregados  dos  órgãos  e  entidades  quanto  à
 implementação da LGPD no âmbito municipal;
-–
-II       disponibilizar   canal   de   atendimento   ao   titular   de   dados,
+II  –   disponibilizar   canal   de   atendimento   ao   titular   de   dados,
 considerando as atribuições gerais da Ouvidoria-Geral , definidas no
 art. 12 da Lei nº 571, de 21 de dezembro de 2021;
-–
-III    desenvolver ações que contribuam para a consolidação de uma
+III – desenvolver ações que contribuam para a consolidação de uma
 cultura  de  ética,  probidade  e  transparência  no  tratamento  de  dados
 pessoais.
-–
-IV    produzir manuais e documentos de apoio para a implementação
+IV – produzir manuais e documentos de apoio para a implementação
 da LGPD no Município;
-–
-V      atuar  de  forma  coordenada  com  o  Comitê  de  Privacidade  e
+V  –  atuar  de  forma  coordenada  com  o  Comitê  de  Privacidade  e
 Proteção    de    Dados,    reportando    periodicamente    relatórios    de
 atendimentos   e   eventuais   vulnerabilidades   detectadas,   para   o
 constante aperfeiçoamento das políticas de governança.
 SEÇÃO II
 DA PROCURADORIA- GERAL NA APLICAÇÃO DA LGPD
 Art. 22. Compete à Procuradoria-Geral:
-–
-I      disponibilizar  minutas  padronizadas  de  contratos,  convênios,
+I  –  disponibilizar  minutas  padronizadas  de  contratos,  convênios,
 acordos de cooperação, termos de uso de sistema de informação  da
 Administração Pública e demais instrumentos congêneres necessários
 a implementação da LGPD, observando, em casos de dispêndios de
-–
-recursos  públicos,  as  disposições  da  Lei  nº  14.133/2021      Lei  de
+recursos  públicos,  as  disposições  da  Lei  nº  14.133/2021  –  Lei  de
 Licitações e Contratos.
-–
-II      responder  a  consultas  específicas  à  aplicação  da  LGPD  no
+II  –  responder  a  consultas  específicas  à  aplicação  da  LGPD  no
 Município,   desde   que   encaminhadas   pela   Ouvidoria-Geral   do
 Município.
 SEÇÃO III
 DO CONTROLADOR DE DADOS
 Art.   23.   O   Controlador   deverá   indicar   um   encarregado   pelo
 tratamento de dados pessoais, e exercer as seguintes atribuições:
-–
-I      dar  cumprimento,  no  âmbito  de  cada  órgão  ou  entidade,  ao
+I  –  dar  cumprimento,  no  âmbito  de  cada  órgão  ou  entidade,  ao
 disposto na LGPD e às orientações e recomendações da Procuradoria-
 Geral;
-–
-II       atender  as  solicitações  encaminhadas  pela  Ouvidoria-Geral,
+II  –  atender  as  solicitações  encaminhadas  pela  Ouvidoria-Geral,
 buscando cessar eventuais violações à LGPD;
-–
-III      encaminhar  ao  Encarregado  informações  que  venham  a  ser
+III  –  encaminhar  ao  Encarregado  informações  que  venham  a  ser
 solicitadas;
 SEÇÃO IV
 DO ENCARREGADO DE DADOS
@@ -488,8 +470,7 @@ aplicação   deste   Decreto,   bem   como   elaborar   regulamentação
 complementar, no âmbito de suas competências.
 Art. 33. Este Decreto entra em vigor na data de sua publicação.
 GABINETE DA PREFEITA MUNICIPAL DE RIO PRETO DA
-–
-EVA    AM, 11 de maio de 2026.
+EVA – AM, 11 de maio de 2026.
 MARIA DO SOCORRO NOGUEIRA FONTINELE
 Prefeita Municipal
 Publicado por:
