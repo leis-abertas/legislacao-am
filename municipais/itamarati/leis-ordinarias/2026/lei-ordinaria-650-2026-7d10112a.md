@@ -25,8 +25,8 @@ LEI MUNICIPAL Nº 650, DE 8 DE MAIO DE 2026.
 LEI MUNICIPAL Nº 650, de 8 de maio de 2026.
 Institui  o  Programa  Municipal  de  Capacitação  e
 Geração  de  Renda  para  Mulheres  em  Situação  de
-Vulnerabilidade    Social,   denominado   ―Programa
-Mulher que  Costura‖, no  âmbito  do  Município  de
+Vulnerabilidade    Social,   denominado   “Programa
+Mulher que  Costura”, no  âmbito  do  Município  de
 Itamarati,    Estado    do    Amazonas;   e   dá   outras
 providências.
 O  PREFEITO  MUNICIPAL  DE  ITAMARATI,  no  uso  de  suas
@@ -40,7 +40,7 @@ DAS DISPOSIÇÕES GERAIS
 
 Art.  1º  Fica  instituído  o  Programa  Municipal  de  Capacitação  e
 Geração  de  Renda  para  Mulheres  em  Situação  de  Vulnerabilidade
-Social, denominado ―Programa Mulher que Costura‖, no âmbito do
+Social, denominado “Programa Mulher que Costura”, no âmbito do
 Município de Itamarati, Estado do Amazonas.
 Parágrafo único. O Programa Mulher que Costura tem por finalidade
 promover a inclusão social e econômica das mulheres em situação de
@@ -48,18 +48,18 @@ vulnerabilidade  social,  por  meio  da  capacitação  profissional  em
 costura, do incentivo ao empreendedorismo e do apoio à geração de
 renda autônoma.
 Art.  2º  Para  a  execução  do  Programa  Mulher  que  Costura,  fica
-denominado ―Casa de Costura Luciana Cavalcante‖ o espaço público
+denominado “Casa de Costura Luciana Cavalcante” o espaço público
 municipal  destinado  ao  desenvolvimento  de  suas  atividades,  em
 homenagem  à  costureira  Luciana  Cavalcante  Alemão,  natural  do
 Município de Itamarati, de reconhecida dedicação ao ofício da costura
 e à vida comunitária local, já falecida, nos termos da Lei Federal nº
 6.454, de 24 de outubro de 1977.
-§  1º A denominação ―Casa  de  Costura  Luciana  Cavalcante‖ será
+§  1º A denominação “Casa  de  Costura  Luciana  Cavalcante” será
 reproduzida,  obrigatoriamente,  na  placa  de  identificação  do  espaço,
 nas   comunicações   oficiais   e   nos   materiais   de   divulgação   das
 atividades do Programa.
 §  2º  A  Casa  de  Costura  Luciana  Cavalcante  adotará  o  slogan
-institucional   ―Costurando   Oportunidades‖,   a   ser   utilizado  nas
+institucional   “Costurando   Oportunidades”,   a   ser   utilizado  nas
 comunicações e nos materiais institucionais do Programa Mulher que
 Costura.
 Art. 3º O Programa será vinculado à Secretaria Municipal da Mulher,
