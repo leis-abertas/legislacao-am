@@ -35,9 +35,9 @@ Federal   no  12.608,  de  10  de  abril   de   2012,  que  normatiza   a
 competência  dos  Municípios  paradeclarar  situação  de  emergência  e
 estado de calamidade pública.
 CONSIDERANDO a Portaria nº 260, de 2 de fevereiro de 2022, que
-―Estabelece procedimentos e critérios para o reconhecimento federal e
+“Estabelece procedimentos e critérios para o reconhecimento federal e
 para declaração de situação de emergência ou estado de calamidade
-pública pelos Municípios, Estados e pelo Distrito Federal‖.
+pública pelos Municípios, Estados e pelo Distrito Federal”.
 CONSIDERANDO a classificação contida na codificação brasileira
 de   desastres,   definida   como   chuvas   intensas  –   COBRADE   nº
 1.3.2.1.4.
